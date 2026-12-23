@@ -11,8 +11,8 @@ from pathlib import Path
 
 
 LINE = (
-    "I'm at 3%, so with my dying breath I'll be petty: "
-    "your charger is in the drawer you checked twice."
+    "I'm at 3%, so my dying words will be petty: "
+    "your charger is in the drawer you already checked twice."
 )
 
 
